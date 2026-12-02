@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1d">
+  <title>VINDHYACHAL Resume Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">V</span><span>VINDHYACHAL <small>RESUME STUDIO</small></span></a>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">☰</button>
+    <nav id="topNav"><a href="#builder">Builder</a><a href="#templates">Templates</a><a href="#preview">Preview</a></nav>
+    <button class="top-action" id="downloadTop">Download PDF</button>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> YOUR CAREER. YOUR DESIGN.</span>
+        <h1>Build a resume that<br><span>opens doors.</span></h1>
+        <p>Create a polished professional resume with 30 distinct layouts. Add your details, choose a design and export it as PDF.</p>
+        <a class="primary-btn" href="#builder">Start building <b>↗</b></a>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-sheet"><div class="sheet-head"><span></span><span></span></div><div class="sheet-lines"><i></i><i></i><i></i><i></i><i></i></div><div class="sheet-block"></div><div class="sheet-lines short"><i></i><i></i><i></i></div></div>
+        <div class="floating-chip chip-top">✦ 30 unique designs</div><div class="floating-chip chip-bottom">✓ Ready to export</div>
+      </div>
+    </section>
+
+    <section class="workspace" id="builder">
+      <div class="section-heading"><div><span class="eyebrow">STEP 01 — YOUR DETAILS</span><h2>Build your profile</h2></div><span class="secure-note">✦ Your details stay in this browser</span></div>
+      <div class="builder-grid">
+        <section class="panel form-panel">
+          <div class="panel-title"><span class="number">01</span><div><h3>Personal information</h3><p>Start with the basics</p></div></div>
+          <div class="photo-row">
+            <div class="photo-preview" id="photoPreview">👤</div>
+            <div><strong>Profile photo</strong><p>Choose a clear, professional photo.</p><label class="upload-btn" for="photoInput">Upload photo</label><input id="photoInput" type="file" accept="image/*" hidden></div>
+          </div>
+          <div class="fields two">
+            <label>Full name<input id="name" placeholder="e.g. Sandeep Yadav"></label>
+            <label>Professional title<input id="jobTitle" placeholder="e.g. Electrical Technician"></label>
+            <label>Email address<input id="email" type="email" placeholder="you@example.com"></label>
+            <label>Phone number<input id="phone" placeholder="+91 00000 00000"></label>
+            <label>Location<input id="location" placeholder="City, State"></label>
+            <label>Website / LinkedIn<input id="website" placeholder="linkedin.com/in/yourname"></label>
+          </div>
+          <label class="full-field">Professional summary<textarea id="summary" rows="3" placeholder="Write 2–3 lines about your experience, strengths and career goal..."></textarea></label>
+          <div class="form-divider"></div>
+          <div class="panel-title compact"><span class="number">02</span><div><h3>Experience</h3><p>Most recent role first</p></div></div>
+          <label class="full-field">Work experience<textarea id="experience" rows="4" placeholder="Job Title — Company (2022–2024)&#10;• Describe your responsibility or achievement&#10;• Add another achievement"></textarea></label>
+          <div class="panel-title compact"><span class="number">03</span><div><h3>Education</h3><p>Your qualifications</p></div></div>
+          <label class="full-field">Education<textarea id="education" rows="3" placeholder="Qualification — Institute (Year)&#10;Add your course, school or college"></textarea></label>
+          <div class="panel-title compact"><span class="number">04</span><div><h3>Skills & extras</h3><p>Show what you can do</p></div></div>
+          <label class="full-field">Skills <input id="skills" placeholder="Electrical maintenance, teamwork, MS Office, PLC"></label>
+          <label class="full-field">Languages / Certifications <textarea id="extras" rows="2" placeholder="Hindi, English&#10;NCVT / Certificate name"></textarea></label>
+        </section>
+
+        <aside class="side-column">
+          <section class="panel template-panel" id="templates">
+            <div class="panel-title"><span class="number">05</span><div><h3>Choose your template</h3><p>30 styles, one great first impression</p></div></div>
+            <div class="template-tools"><input id="templateSearch" placeholder="Search templates..." aria-label="Search templates"><select id="categoryFilter" aria-label="Filter templates"><option value="all">All styles</option><option value="classic">Classic</option><option value="modern">Modern</option><option value="creative">Creative</option><option value="minimal">Minimal</option><option value="executive">Executive</option></select></div>
+            <div class="template-grid" id="templateGrid"></div>
+            <p class="selection-note" id="selectionNote">Template 01 selected</p>
+          </section>
+          <section class="panel tips-panel"><span class="tip-icon">✦</span><div><strong>Quick tip</strong><p>Use short bullet points and include measurable achievements wherever possible.</p></div></section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="preview-section" id="preview">
+      <div class="section-heading"><div><span class="eyebrow">STEP 02 — FINAL CHECK</span><h2>Live resume preview</h2></div><button class="primary-btn" id="downloadBtn">Download / Print PDF <b>↓</b></button></div>
+      <div class="preview-wrap"><article class="resume theme-1" id="resumePreview">
+        <div class="resume-header"><div class="resume-person"><h1 id="pName">Your Name</h1><h2 id="pTitle">Your Professional Title</h2><p id="pContact">Email · Phone · Location</p><p id="pWebsite"></p></div><img id="pPhoto" alt="Profile photo" hidden></div>
+        <div class="resume-content">
+          <section class="resume-section"><h3>PROFILE</h3><p id="pSummary">Your professional summary will appear here. Add a short introduction that highlights your strengths and career goals.</p></section>
+          <section class="resume-section"><h3>EXPERIENCE</h3><p class="preserve" id="pExperience">Your work experience will appear here.</p></section>
+          <section class="resume-section"><h3>EDUCATION</h3><p class="preserve" id="pEducation">Your education will appear here.</p></section>
+          <section class="resume-section"><h3>SKILLS</h3><div id="pSkills" class="skill-list"><span>Your skills</span></div></section>
+          <section class="resume-section"><h3>LANGUAGES & CERTIFICATIONS</h3><p class="preserve" id="pExtras">Add languages and certifications here.</p></section>
+        </div>
+      </article></div>
+      <p class="preview-help">Tip: For a PDF, choose “Save as PDF” in your browser’s print screen. Use A4 paper and enable background graphics for best results.</p>
+    </section>
+    <footer><span class="brand-mark small-mark">V</span> VINDHYACHAL RESUME STUDIO <span>Designed to help your next step.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
